@@ -42,7 +42,7 @@ header li {
     display: none;
     opacity: 0;
     position: fixed;
-    left: 33.6rem;
+    right: 37rem;
     top: 5rem;
     border-radius: 6px;
     transition: all 0.4s ease;
