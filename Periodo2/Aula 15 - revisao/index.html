@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Revisão</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+            body {
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            header, footer { /* Vírgula - seleciona os dois */
+                background-color: #0c3453;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 2rem 20rem;
+            }
+            header a {
+                text-decoration: none;
+                color: white;
+            }
+            header nav ol {
+                list-style-type: none;
+                display: flex;
+                gap: 2rem;
+            }
+
+            main {
+                max-width: 70rem;
+                margin: 2rem auto;
+                padding: 2rem;
+                background-color: #f2f2f2;
+            }
+            section {
+                display: flex;
+                gap: 1rem;
+                margin-bottom: 1rem;
+            }
+            section div {
+                /* width: 45%;  */
+                flex-grow: 0; /* Obedece a largura disponível para o card */
+                background-color: white;
+                padding: 1rem;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1><a href="index.html">JOGOS INTERNOS</a></h1>
+            <nav>
+                <ol>
+                    <li><a href="">Abertura</a></li>
+                    <li><a href="">Modalidades</a></li>
+                    <li><a href="">Horários</a></li>
+                    <li><a href="">Organizadores</a></li>
+                    <li><a href="">Contato</a></li>
+                </ol>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, fuga at. Expedita magnam, voluptas dolore temporibus voluptatem, minima, suscipit modi est possimus sit quisquam dolorem eveniet officia. Et, reiciendis saepe.</p>
+                </div>
+                <div>
+                    <p>Neque, facere! Nam suscipit hic minima ab aut, minus, debitis ullam quae laborum autem iure, modi ex nisi dignissimos praesentium molestias provident earum sunt sit voluptatem omnis vitae. Magnam, et!</p>
+                </div>
+                <div>
+                    <p>Quos, porro suscipit? Velit qui ducimus nesciunt excepturi voluptatum, reprehenderit maiores officiis facilis nisi nobis placeat illo expedita perspiciatis perferendis officia ut harum inventore dolorem iusto fuga architecto in mollitia.</p>
+                </div>
+            </section>
+            <section>
+                <div style="order: 1;">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, fuga at. Expedita magnam, voluptas dolore temporibus voluptatem, minima, suscipit modi est possimus sit quisquam dolorem eveniet officia. Et, reiciendis saepe.</p>
+                </div>
+                <div style="order: 0;">
+                    <p id="resultado"></p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>Desenvolvido por DIATINF/IFRN.</p>
+            <p>Email <input type="email" id="texto" placeholder="Inserir entrada aqui"></p>
+        </footer>
+        <script src="principal.js"></script>
+        <!-- Inserindo JS externo na página -->
+    </body>
+</html>
