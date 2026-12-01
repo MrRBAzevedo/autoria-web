@@ -29,21 +29,22 @@ header li {
     background-color: #333f5c;
     padding: 1rem;
     border-radius: 6px;
-}
-#menu_computador {
     position: relative;
 }
-#menu_computador:hover ol {
-    display: block;
-    opacity: 1;
-}
-#menu_computador ol {
+.submenu ol {
     background-color: #333f5c;
-    display: none;
-    opacity: 0;
-    position: fixed;
-    right: 37rem;
-    top: 5rem;
-    border-radius: 6px;
-    transition: all 0.4s ease;
+    visibility: hidden;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    top: 2rem;
+    right: -1.6rem;
+    transition: top 0.6s ease;
 }
+.submenu:hover ol {
+    visibility: visible;
+    top: 3rem;
+}
+
+
