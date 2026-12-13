@@ -9,6 +9,7 @@
                 margin: 0;
                 padding: 0;
                 font-family: Arial, Helvetica, sans-serif;
+                font-size: 1rem;
             }
             body {
                 height: 100vh;
@@ -94,6 +95,7 @@
             let aumentar = document.getElementById("aumentar");
             let diminuir = document.getElementById("diminuir");
             let mudarCor = document.getElementById("mudarCor");
+            let cor_atual = 0;
 
             enviar.addEventListener("click", function(e){
                 let senha1 = document.getElementById("senha1").value;
@@ -112,9 +114,37 @@
 
             const cores = ["white", "yellow", "blue", "red", "green", "brown"];
             mudarCor.addEventListener("click", function(e){
-                let cor = Math.floor(Math.random() * 7);
-                document.body.style.backgroundColor = cores[cor];
+                let cor = cor_atual;
 
+                while (cor_atual == cor) {
+                    cor_atual = Math.floor(Math.random() * 6);
+                }
+  
+                document.body.style.backgroundColor = cores[cor_atual];
+
+                console.log(window.getComputedStyle(document.body).backgroundColor);
+            })
+
+            aumentar.addEventListener("click", function(e){
+                let tamanho_atual = parseInt(window.getComputedStyle(document.documentElement).fontSize, 10);
+                /* Utilizar window.getComputedStyle(elemento).fontSize para retornar o 
+                tamanho atual da fonte.
+                   Aqui, document.documentElement refere-se à tag raiz <html/>
+                */
+
+                if (tamanho_atual < 22) {
+                    document.documentElement.style.fontSize = `${tamanho_atual + 2}px`;
+                    console.log(`Tamanho atual da fonte: ${tamanho_atual + 2}px`);
+                }
+            })
+
+            diminuir.addEventListener("click", function(e){
+                let tamanho_atual = parseInt(window.getComputedStyle(document.documentElement).fontSize, 10);
+
+                if (tamanho_atual > 8) {
+                    document.documentElement.style.fontSize = `${tamanho_atual - 2}px`;
+                    console.log(`Tamanho atual da fonte: ${tamanho_atual - 2}px`);
+                }
             })
 
         </script>
