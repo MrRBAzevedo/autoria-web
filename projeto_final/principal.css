@@ -80,12 +80,27 @@ main a {
 main a:hover {
     color: #EE935E;
 }
+main section {
+    margin: 1rem 0 2rem 0;
+}
 main section > div{
     display: flex;
     gap: 2rem;
     align-items: center;
 
 }
+
+
+@keyframes Aparecer {
+    /* Dica do ChatGPT para criar animação para as imagens. */
+    from {
+        opacity: 0.6;
+    } to {
+        opacity: 1;
+    }
+}
+
+
 #imagensSetup {
     width: 130rem;
     display: flex;
@@ -100,6 +115,8 @@ main section > div{
 #imagensSetup img {
     height: 20rem;
     width: 100%;
+    display: none;
+    animation: Aparecer 0.4s ease;
 }
 #imagensSetup button {
     flex: 1;
@@ -114,23 +131,49 @@ main section > div{
 #imagensSetup button:hover {
     background-color: #253250;
 }
-#imagemSetupGamer {
+#imagensSetup #imagemSetupGamer {
     display: block;
 }
-#imagemSetupTrabalho {
-    display: none;
-}
-#imagemSetupEstudo {
-    display: none;
-    opacity: 0;
-    transition: opacity 0.4s ease;
+#imagensSetup #botaoSetupGamer {
+    background-color: #253250;
 }
 
+
+
+#definicoes {
+    margin-top: 3rem;
+    color: white;
+}
+#definicoes div {
+    width: 24rem;
+    height: 25rem;
+    background-color: #333f5c;
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    transition: transform 0.4s ease;
+}
+#definicoes div:hover {
+    transform: translateY(-0.5rem);
+}
+#definicoes h3 {
+    font-size: 1.5rem;
+}
+#definicoes img {
+    display: block;
+    max-width: 20rem;
+    height: 12rem;
+    border-radius: 10px;
+}
 
 footer {
     background-image: url(imagens/footer_background.png);
     background-size: cover;
     margin-top: auto;
+    /* Utilizado para mandar o footer para o final da página */
     color: white;
     padding: 3rem;
     text-align: center;

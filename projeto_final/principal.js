@@ -6,19 +6,23 @@ let imagemSetupTrabalho = document.getElementById("imagemSetupTrabalho");
 let imagemSetupEstudo = document.getElementById("imagemSetupEstudo");
 
 function ImagemSetup(botao) {
-    imagemSetupEstudo.style.display = "none";
-    imagemSetupTrabalho.style.display = "none";
     imagemSetupGamer.style.display = "none";
+    imagemSetupTrabalho.style.display = "none";
+    imagemSetupEstudo.style.display = "none";
+    botaoSetupGamer.style.backgroundColor = "#333f5c";
+    botaoSetupTrabalho.style.backgroundColor = "#333f5c";
+    botaoSetupEstudo.style.backgroundColor = "#333f5c";
 
     if (botao == "gamer") {
         imagemSetupGamer.style.display = "block";
+        botaoSetupGamer.style.backgroundColor = "#253250";
     } else if (botao == "trabalho") {
         imagemSetupTrabalho.style.display = "block";
+        botaoSetupTrabalho.style.backgroundColor = "#253250";
     } else if (botao == "estudo") {
         imagemSetupEstudo.style.display = "block";
-        imagemSetupEstudo.style.opacity = "1";
+        botaoSetupEstudo.style.backgroundColor = "#253250";
     }
-
 } 
 
 botaoSetupGamer.addEventListener("click", () => ImagemSetup("gamer"));
