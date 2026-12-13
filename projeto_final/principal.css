@@ -81,7 +81,7 @@ main a:hover {
     color: #EE935E;
 }
 main section {
-    margin: 1rem 0 2rem 0;
+    margin: 1rem 0 3rem 0;
 }
 main section > div{
     display: flex;
@@ -147,7 +147,7 @@ main section > div{
 #definicoes div {
     width: 24rem;
     height: 25rem;
-    background-color: #333f5c;
+    background-color: #253250;
     padding: 2rem;
     border-radius: 10px;
     display: flex;
@@ -168,6 +168,53 @@ main section > div{
     height: 12rem;
     border-radius: 10px;
 }
+
+#comparacao {
+    background-color: #253250;
+    margin-top: 2rem;
+    color: white;
+    gap: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 10px;
+}
+#comparacao div {
+    display: flex;
+    align-items: center;
+}
+#comparacao button {
+    background-color: #333f5c;
+    color: white;
+    font-size: 1.4rem;
+    display: inline-block;
+    padding: 1rem;
+    width: 40rem;
+    border: none;
+    transition: background-color 0.4s ease;
+}
+#comparacao button:hover {
+    background-color: #253250;
+}
+#comparacao img {
+    width: 30rem;
+    height: 20rem;
+    border-radius: 10px;
+}
+#comparacao #botaoAntes {
+    background-color: #253250;
+}
+#comparacao #antes {
+    gap: 2rem;
+    padding: 2rem;
+    animation: Aparecer 0.3s ease;
+}
+#comparacao #depois {
+    display: none;
+    gap: 2rem;
+    padding: 2rem;
+    animation: Aparecer 0.3s ease;
+}
+
 
 footer {
     background-image: url(imagens/footer_background.png);
