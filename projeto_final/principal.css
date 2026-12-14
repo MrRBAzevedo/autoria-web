@@ -1,3 +1,6 @@
+html {
+    scroll-behavior: smooth;
+}
 * {
     margin: 0;
     padding: 0;
@@ -248,9 +251,22 @@ main section > div{
 
 #visualizacaoComponentes {
     justify-content: center;
+    display: relative;
 }
 #visualizacaoComponentes img {
     width: 60rem;
+}
+#visualizacaoComponentes #visualizacaoCpu {
+    position: absolute;
+    left: 660px;
+    top: 80.5rem;
+}
+#visualizacaoComponentes a {
+    text-decoration: none;
+    color: white;
+    background-color: #333f5c;
+    padding: 2rem;
+    border-radius: 12rem;
 }
 
 
